@@ -1,0 +1,6 @@
+{
+  "name": "Circuit Breaker Usage Calculator",
+  "description": "An intuitive calculator to determine the required electrical power (kW) and recommend the appropriate wire gauge (SQ/mm²) for a given circuit breaker setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
